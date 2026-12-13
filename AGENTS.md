@@ -17,14 +17,14 @@ Keep existing package exports and generated declaration contracts intentional. U
 
 Read relevant entrypoints and references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills). Each entrypoint is `skills/<name>/SKILL.md`. For ChatGPT and other connector-based agents, direct reading is sufficient familiarization; filesystem agents can read the same source or use verified installed copies. No installer or new dependency is required.
 
-| Task | Relevant skills |
-| --- | --- |
-| Architecture, interfaces and naming | software-design |
-| Runtime, types and correctness | javascript, typescript, code-safety |
-| Contracts, comments and JSDoc | code-documentation |
-| Behavior changes, defects and review | testing, refactoring, debugging, code-review |
-| Tooling, dependencies and CI | project-setup, dependency-management, ci-cd |
-| Git, worktrees, review and release | git-commit, git-worktree, pull-request, release |
+| Task                                 | Relevant skills                                 |
+| ------------------------------------ | ----------------------------------------------- |
+| Architecture, interfaces and naming  | software-design                                 |
+| Runtime, types and correctness       | javascript, typescript, code-safety             |
+| Contracts, comments and JSDoc        | code-documentation                              |
+| Behavior changes, defects and review | testing, refactoring, debugging, code-review    |
+| Tooling, dependencies and CI         | project-setup, dependency-management, ci-cd     |
+| Git, worktrees, review and release   | git-commit, git-worktree, pull-request, release |
 
 Until acceptance, applicable [pinned Handbook standards](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08) remain authoritative subject to explicit local overrides. Do not silently adopt candidate commit-parser/versioning changes. If shared guidance cannot be read, follow the local essentials and disclose material gaps. Keep private resources within authorized access.
 
@@ -47,17 +47,17 @@ Use scoped titles `tag(scope): gitmoji title`, intent-matched bullets for substa
 
 Use existing root package scripts through `vpr` (`vp run`).
 
-| Task | Command |
-| --- | --- |
-| Format | `vpr fmt` |
-| Lint | `vpr lint` |
-| Check | `vpr check` |
-| Test | `vpr test` |
-| Pack | `vpr pack` |
-| Library development | `vpr dev:library` |
-| Playground development | `vpr dev:vanilla` |
-| Playground build | `vpr build:vanilla` |
-| Full readiness | `vpr ready` |
+| Task                   | Command             |
+| ---------------------- | ------------------- |
+| Format                 | `vpr fmt`           |
+| Lint                   | `vpr lint`          |
+| Check                  | `vpr check`         |
+| Test                   | `vpr test`          |
+| Pack                   | `vpr pack`          |
+| Library development    | `vpr dev:library`   |
+| Playground development | `vpr dev:vanilla`   |
+| Playground build       | `vpr build:vanilla` |
+| Full readiness         | `vpr ready`         |
 
 Most changes require `vpr fmt` then `vpr ready`. For package-only behavior, run `vpr test` and `vpr pack`; for playground-only behavior use `vpr build:vanilla`; for formatting-only changes run `vpr fmt`. Run broader applicable checks at integration boundaries. The Ready workflow uses `vp run ready` on Node 24; preserve its existing task/cache ownership. Report exact commands and results; skipped or blocked checks are not passes.
 
