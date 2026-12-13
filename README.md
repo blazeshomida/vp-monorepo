@@ -406,7 +406,7 @@ Rules:
 - `_*.ts` files are private to the vertical.
 - `_*/` folders are private implementation folders.
 - Do not import from another vertical's `_` files.
-- Promote code to shared only after at least two real call sites need it.
+- Promote code to shared only after at least two real call sites need the same contract; similar syntax alone is insufficient.
 - Shared code should have a clear name and ownership.
 - Avoid vague dumping grounds like `utils`.
 - Keep tests near the code they verify.
@@ -610,18 +610,6 @@ AGENTS.md
 
 Use `AGENTS.md` for working rules, repository boundaries, verification expectations, and commit guidance.
 
-## Handbook References
+## Shared engineering guidance
 
-This template follows Blaze's handbook for reusable engineering standards.
-
-Primary handbook:
-
-- [Handbook](https://github.com/blazeshomida/handbook)
-- [Standards](https://github.com/blazeshomida/handbook/tree/main/standards)
-- [Templates](https://github.com/blazeshomida/handbook/tree/main/templates)
-
-Relevant standards:
-
-- [TypeScript](https://github.com/blazeshomida/handbook/blob/main/standards/code/typescript.md)
-- [Tooling](https://github.com/blazeshomida/handbook/blob/main/standards/tooling.md)
-- [Workflow](https://github.com/blazeshomida/handbook/tree/main/standards/workflow)
+[AGENTS.md](AGENTS.md) identifies local requirements, commands, and relevant [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills). Read relevant source files directly or use a verified installed copy. No installer is required. Applicable [pinned Handbook standards](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08/standards) remain authoritative pending migration acceptance.
