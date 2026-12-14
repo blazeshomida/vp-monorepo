@@ -13,9 +13,9 @@ A minimal Vite+ workspace starter for TypeScript packages and playground consume
 
 Keep existing package exports and generated declaration contracts intentional. Use named public types and explicit runtime boundaries. Preserve private starter package status and existing metadata; publication requires an intentional project conversion and authorized release.
 
-## Shared guidance — migration pilot
+## Shared guidance
 
-Read relevant entrypoints and references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1d525076719fd70bad64fe46b310c80ab00f9024/skills). Each entrypoint is `skills/<name>/SKILL.md`. For ChatGPT and other connector-based agents, direct reading is sufficient familiarization; filesystem agents can read the same source or use verified installed copies. No installer or new dependency is required.
+Read relevant entrypoints and references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/1268008a2dbf7adb23b33672825ab3c1d9b71afe/skills). Each entrypoint is `skills/<name>/SKILL.md`. For ChatGPT and other connector-based agents, direct reading is sufficient familiarization; filesystem agents can read the same source or use verified installed copies. No installer or new dependency is required.
 
 | Task                                 | Relevant skills                                 |
 | ------------------------------------ | ----------------------------------------------- |
@@ -26,7 +26,7 @@ Read relevant entrypoints and references from [Skills at the reviewed revision](
 | Tooling, dependencies and CI         | project-setup, dependency-management, ci-cd     |
 | Git, worktrees, review and release   | git-commit, git-worktree, pull-request, release |
 
-Until acceptance, applicable [pinned Handbook standards](https://github.com/blazeshomida/handbook/tree/4d7eac23e1d3c2105b55efc93b594095e7638f08) remain authoritative subject to explicit local overrides. Do not silently adopt candidate commit-parser/versioning changes. If shared guidance cannot be read, follow the local essentials and disclose material gaps. Keep private resources within authorized access.
+Skills is the canonical reusable reference for the [accepted reference-policy scope](https://github.com/blazeshomida/skills/blob/1268008a2dbf7adb23b33672825ab3c1d9b71afe/docs/migration/2026-12-14-authority-transition.md) approved on December 14, 2026. Read this scope at the pinned revision; local requirements, explicit exceptions, existing release engines and actual verification/authorization gates retain precedence. Do not introduce or change commit parsers, release automation or publication behavior merely to adopt reference guidance. If shared guidance is unavailable, follow the local essentials and report material gaps. Reference reading is familiarization, not proof of native activation or improved agent behavior. Keep private resources within authorized access.
 
 ## Local engineering rules
 
@@ -41,7 +41,7 @@ Until acceptance, applicable [pinned Handbook standards](https://github.com/blaz
 
 Use sibling worktrees at `{repo}.worktrees/{slugified-branch}` (replace branch-name slashes with hyphens). Keep the main checkout at the repository root; verify ownership and active paths before editing or changing Git state. Never nest worktrees inside the main checkout.
 
-Use scoped titles `tag(scope): gitmoji title`, intent-matched bullets for substantive bodies and meaningful commits within cohesive PRs. Follow applicable pinned Handbook commit/PR rules and explicit overrides pending acceptance. Prefer rebase integration. Do not commit, push, merge, rewrite history or clean up branches/worktrees without applicable authorization. Report actual results, risks and pending checks. Keep documentation commits after implementation unless needed to guide it.
+Use scoped titles `tag(scope): gitmoji title`, intent-matched bullets for substantive bodies and meaningful commits within cohesive PRs. Follow the accepted Skills commit/PR reference rules and explicit local overrides. Prefer rebase integration. Do not commit, push, merge, rewrite history or clean up branches/worktrees without applicable authorization. Report actual results, risks and pending checks. Keep documentation commits after implementation unless needed to guide it.
 
 ## Commands and verification
 
