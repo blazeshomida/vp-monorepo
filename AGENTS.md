@@ -15,7 +15,7 @@ Keep existing package exports and generated declaration contracts intentional. U
 
 ## Shared guidance
 
-Read relevant entrypoints and references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/802f52f43f7bf1d368e34d81d58e19c1db582c41/skills). Each entrypoint is `skills/<name>/SKILL.md`. For ChatGPT and other connector-based agents, direct reading is sufficient familiarization; filesystem agents can read the same source or use verified installed copies. No installer or new dependency is required.
+Read relevant entrypoints and references from [Skills at the reviewed revision](https://github.com/blazeshomida/skills/tree/8ee7f5a5dc002128ae4e840c2270dc40761e2729/skills). Each entrypoint is `skills/<name>/SKILL.md`. For ChatGPT and other connector-based agents, direct reading is sufficient familiarization; filesystem agents can read the same source or use verified installed copies. No installer or new dependency is required.
 
 | Task                                 | Relevant skills                                 |
 | ------------------------------------ | ----------------------------------------------- |
